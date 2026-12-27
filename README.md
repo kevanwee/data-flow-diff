@@ -4,6 +4,8 @@
 
 **Detect privacy-relevant changes between processing manifests.** A standalone CLI and offline evidence-review workspace for privacy engineers, developers and DPO reviewers.
 
+Part of [somnoire](https://github.com/kevanwee/somnoire), a stack of skills for legal professionals.
+
 ![Local review workspace](docs/images/review.png)
 
 ## A complete sample matter
