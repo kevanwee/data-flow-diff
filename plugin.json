@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "data-flow-diff",
+  "description": "Detect privacy-relevant changes between two processing manifests.",
+  "author": {
+    "name": "Kevan Wee"
+  },
+  "repository": "https://github.com/kevanwee/data-flow-diff",
+  "license": "MIT"
+}
